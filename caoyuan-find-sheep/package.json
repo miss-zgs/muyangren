@@ -1,0 +1,18 @@
+{
+  "name": "caoyuan-find-sheep",
+  "version": "1.0.0",
+  "description": "草原牧歌·找羊 - 微信小游戏（Cocos Creator 3.x）",
+  "main": "test.ts",
+  "scripts": {
+    "test": "npx ts-node test.ts",
+    "test:assets": "npx ts-node assets/test.ts",
+    "lint": "npx tsc --noEmit"
+  },
+  "keywords": ["cocos", "wechat-minigame", "sheep", "grassland"],
+  "author": "草原牧歌开发团队",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

@@ -9,7 +9,9 @@
 ```
 docs/
 ├── README.md                                    # 项目说明文档（本文档）
+├── DOCS-INDEX.md                                # 文档索引（本文件）
 ├── 2026-05-17-development-journey.md            # 开发路程记录
+├── 2026-05-19-cocos-scene-development.md        # Cocos 场景脚本开发记录
 └── superpowers/
     ├── muyangren-todo.md                        # 项目待办清单
     └── specs/

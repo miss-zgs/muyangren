@@ -9,14 +9,15 @@
     "skipLibCheck": true,
     "baseUrl": "./assets",
     "paths": {
-      "@core/*":    ["scripts/core/*"],
-      "@entity/*":  ["scripts/entity/*"],
-      "@level/*":   ["scripts/level/*"],
-      "@map/*":     ["scripts/map/*"],
-      "@tracking/*":["scripts/tracking/*"],
-      "@ui/*":      ["scripts/ui/*"],
-      "@config/*":  ["configs/*"],
-      "@utils/*":   ["utils/*"]
+      "@core/*":     ["scripts/core/*"],
+      "@entity/*":   ["scripts/entity/*"],
+      "@level/*":    ["scripts/level/*"],
+      "@map/*":      ["scripts/map/*"],
+      "@tracking/*": ["scripts/tracking/*"],
+      "@ui/*":       ["scripts/ui/*"],
+      "@cocos/*":    ["scripts/cocos/*"],
+      "@config/*":   ["configs/*"],
+      "@utils/*":    ["utils/*"]
     }
   },
   "include": ["assets/**/*.ts", "test.ts"]

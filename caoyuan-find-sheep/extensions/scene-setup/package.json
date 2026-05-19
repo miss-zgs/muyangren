@@ -1,0 +1,20 @@
+{
+  "name": "scene-setup",
+  "version": "1.0.0",
+  "description": "草原牧歌 - 一键创建场景并绑定脚本组件",
+  "main": "./dist/main.js",
+  "editor": ">=3.0.0",
+  "contributions": {
+    "menu": [
+      {
+        "path": "i18n:menu.extension/草原牧歌场景搭建",
+        "message": "setup-scenes"
+      }
+    ],
+    "messages": {
+      "setup-scenes": {
+        "methods": ["setupScenes"]
+      }
+    }
+  }
+}
